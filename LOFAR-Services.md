@@ -71,10 +71,10 @@ __POST__: /stage (lofar-stage)
   "cmd": {
     "src": {
       "paths": [
-        "srm://srm.grid.sara.nl:8443/pnfs/grid.sara.nl/data/lofar/ops/projects/lc2_020/250048/---.tar",
-        "srm://srm.grid.sara.nl:8443/pnfs/grid.sara.nl/data/lofar/ops/projects/lc2_020/250048/---.tar",
-        "srm://srm.grid.sara.nl:8443/pnfs/grid.sara.nl/data/lofar/ops/projects/lc2_020/250048/---.tar",
-        "srm://srm.grid.sara.nl:8443/pnfs/grid.sara.nl/data/lofar/ops/projects/lc2_020/250048/---.tar"
+        "srm://srm.grid.sara.nl:8443/pnfs/grid.sara.nl/data/lofar/ops/projects/lc2_020/250048/L250048_SB311_uv.dppp.MS_b8783fe7.tar",
+        "srm://srm.grid.sara.nl:8443/pnfs/grid.sara.nl/data/lofar/ops/projects/lc2_020/250048/L250048_SB312_uv.dppp.MS_eef33b5d.tar",
+        "srm://srm.grid.sara.nl:8443/pnfs/grid.sara.nl/data/lofar/ops/projects/lc2_020/250048/L250048_SB313_uv.dppp.MS_7cfeb1b2.tar",
+        "srm://srm.grid.sara.nl:8443/pnfs/grid.sara.nl/data/lofar/ops/projects/lc2_020/250048/L250048_SB314_uv.dppp.MS_fc3f8ad6.tar"
       ]
     }
   },
@@ -116,11 +116,11 @@ The service will monitor the staging, upon completion it will perform (if `webho
 {
     "requestId": 67014,
     "surls": [
-      "srm://srm.grid.sara.nl:8443/pnfs/grid.sara.nl/data/lofar/ops/projects/lc2_020/250048/---.tar",
-      "srm://srm.grid.sara.nl:8443/pnfs/grid.sara.nl/data/lofar/ops/projects/lc2_020/250048/---.tar",
-      "srm://srm.grid.sara.nl:8443/pnfs/grid.sara.nl/data/lofar/ops/projects/lc2_020/250048/---.tar",
-      "srm://srm.grid.sara.nl:8443/pnfs/grid.sara.nl/data/lofar/ops/projects/lc2_020/250048/---.tar"
-    ]
+        "srm://srm.grid.sara.nl:8443/pnfs/grid.sara.nl/data/lofar/ops/projects/lc2_020/250048/L250048_SB311_uv.dppp.MS_b8783fe7.tar",
+        "srm://srm.grid.sara.nl:8443/pnfs/grid.sara.nl/data/lofar/ops/projects/lc2_020/250048/L250048_SB312_uv.dppp.MS_eef33b5d.tar",
+        "srm://srm.grid.sara.nl:8443/pnfs/grid.sara.nl/data/lofar/ops/projects/lc2_020/250048/L250048_SB313_uv.dppp.MS_7cfeb1b2.tar",
+        "srm://srm.grid.sara.nl:8443/pnfs/grid.sara.nl/data/lofar/ops/projects/lc2_020/250048/L250048_SB314_uv.dppp.MS_fc3f8ad6.tar"
+      ]
 }
 ```
 
@@ -134,10 +134,10 @@ __POST__: /download (lofar-download)
   "cmd": {
     "src": {
       "paths": [
-        "srm://srm.grid.sara.nl:8443/pnfs/grid.sara.nl/data/lofar/ops/projects/lc2_020/250048/---.tar",
-        "srm://srm.grid.sara.nl:8443/pnfs/grid.sara.nl/data/lofar/ops/projects/lc2_020/250048/---.tar",
-        "srm://srm.grid.sara.nl:8443/pnfs/grid.sara.nl/data/lofar/ops/projects/lc2_020/250048/---.tar",
-        "srm://srm.grid.sara.nl:8443/pnfs/grid.sara.nl/data/lofar/ops/projects/lc2_020/250048/---.tar"
+        "srm://srm.grid.sara.nl:8443/pnfs/grid.sara.nl/data/lofar/ops/projects/lc2_020/250048/L250048_SB311_uv.dppp.MS_b8783fe7.tar",
+        "srm://srm.grid.sara.nl:8443/pnfs/grid.sara.nl/data/lofar/ops/projects/lc2_020/250048/L250048_SB312_uv.dppp.MS_eef33b5d.tar",
+        "srm://srm.grid.sara.nl:8443/pnfs/grid.sara.nl/data/lofar/ops/projects/lc2_020/250048/L250048_SB313_uv.dppp.MS_7cfeb1b2.tar",
+        "srm://srm.grid.sara.nl:8443/pnfs/grid.sara.nl/data/lofar/ops/projects/lc2_020/250048/L250048_SB314_uv.dppp.MS_fc3f8ad6.tar"
       ]
     },
     "dest": {
