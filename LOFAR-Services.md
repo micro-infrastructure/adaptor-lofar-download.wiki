@@ -130,35 +130,35 @@ To download files from the LTA to a HPC cluster, perform the request (note the o
 __POST__: /download (lofar-download)
 ```json
 {
-	"id": "download",
-	"cmd": {
-		"src": {
-			"paths": [
-              "srm://srm.grid.sara.nl:8443/pnfs/grid.sara.nl/data/lofar/ops/projects/lc2_020/250048/---.tar",
-              "srm://srm.grid.sara.nl:8443/pnfs/grid.sara.nl/data/lofar/ops/projects/lc2_020/250048/---.tar",
-              "srm://srm.grid.sara.nl:8443/pnfs/grid.sara.nl/data/lofar/ops/projects/lc2_020/250048/---.tar",
-              "srm://srm.grid.sara.nl:8443/pnfs/grid.sara.nl/data/lofar/ops/projects/lc2_020/250048/---.tar"
-			]
-		},
-		"dest": {
-			"host": "pro.cyfronet.pl",
-			"path": "/net/archive/groups/plggprocess/bench"
-		},
-		"credentials": {
-			"username": "plgcushing"
-		},
-		"options": {
-			"partitions": 4,
-			"parallelism": 1
-        },
-        "webhook": {
-            "method": "POST",
-            "url": "...",
-            "headers": {
-              "x-access-token": "..."
-            }
-        }
-	}
+  "id": "download",
+  "cmd": {
+    "src": {
+      "paths": [
+        "srm://srm.grid.sara.nl:8443/pnfs/grid.sara.nl/data/lofar/ops/projects/lc2_020/250048/---.tar",
+        "srm://srm.grid.sara.nl:8443/pnfs/grid.sara.nl/data/lofar/ops/projects/lc2_020/250048/---.tar",
+        "srm://srm.grid.sara.nl:8443/pnfs/grid.sara.nl/data/lofar/ops/projects/lc2_020/250048/---.tar",
+        "srm://srm.grid.sara.nl:8443/pnfs/grid.sara.nl/data/lofar/ops/projects/lc2_020/250048/---.tar"
+      ]
+    },
+    "dest": {
+      "host": "pro.cyfronet.pl",
+      "path": "/net/archive/groups/plggprocess/bench"
+    },
+    "credentials": {
+      "username": "plgcushing"
+    },
+    "options": {
+      "partitions": 4,
+      "parallelism": 1
+    },
+    "webhook": {
+      "method": "POST",
+      "url": "...",
+      "headers": {
+        "x-access-token": "..."
+      }
+    }
+  }
 }
 ```
 
